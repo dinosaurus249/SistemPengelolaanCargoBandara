@@ -3,7 +3,6 @@ package SistemCargoBandara.src;
 import java.util.*;
 
 public class BinarySearch {
-    // Binary Search berdasarkan ID (data harus sudah terurut)
     static Kargo binarySearch(List<Kargo> a, int id) {
         int low = 0, high = a.size() - 1, langkah = 1;
         while (low <= high) {

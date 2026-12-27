@@ -3,7 +3,6 @@ package SistemCargoBandara.src;
 import java.util.*;
 
 public class QuickSort {
-    // Quick Sort: rata-rata O(n log n), terburuk O(n^2)
     static void quickSort(List<Kargo> a, int low, int high, Comparator<Kargo> c) {
         if (low >= high) return;
         Kargo pivot = a.get(high);
